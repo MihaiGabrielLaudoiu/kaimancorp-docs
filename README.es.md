@@ -1,4 +1,5 @@
 # KaimanCorp - Plataforma Web Corporativa 🇪🇸 | Corporate Web Platform 🇬🇧
+[English](README.md) | [Español](README.es.md)
 
 [![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL_3.0-blue.svg)](https://www.gnu.org/licenses/agpl-3.0.html)
 [![Node.js](https://img.shields.io/badge/Node.js-24+-green.svg)](https://nodejs.org/)
@@ -242,12 +243,7 @@ ERP_DEMO_MODE=true
 
 | Documento | Descripción |
 |-----------|-------------|
-| [ARQUITECTURA.md](./docs/ARQUITECTURA.md) | Clean Architecture, patrones, flujos ERP |
-| [ERP-ESPECIFICACION.md](./docs/ERP-ESPECIFICACION.md) | Especificación funcional completa KaimanERP |
-| [API-REFERENCE.md](./docs/API-REFERENCE.md) | Endpoints REST + WebSocket ERP |
-| [SETUP.md](./docs/SETUP.md) | Instalación local, Docker, variables |
-| [DEPLOYMENT.md](./docs/DEPLOYMENT.md) | CI/CD, staging, producción, rollback |
-| [CONTRIBUTING.md](./docs/CONTRIBUTING.md) | Guía contribución, code style, PR template |
+| [kaimancorp-public-doc.md](./docs/kaimancorp-public-doc.md) | Documentación pública del proyecto |
 
 ---
 
@@ -322,7 +318,6 @@ Si eres partner, cliente o integrador interesado en KaimanERP:
 
 - **Web:** [kaimancorp.com](https://www.kaimancorp.com)
 - **ERP Demo:** `/desarrollo-software-erp` (diagnóstico gratis)
-- **Email:** erp@kaimancorp.com
 - **LinkedIn:** [KaimanCorp](https://linkedin.com/company/kaimancorp)
 
 ---

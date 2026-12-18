@@ -839,7 +839,6 @@ Para **diagnóstico ERP gratuito**, **demo guiada**, o **propuesta a medida**:
 | Canal | Detalle |
 |-------|---------|
 | **Web Form** | `/desarrollo-software-erp` → "Quiero mi diagnóstico gratis" |
-| **Email** | erp@kaimancorp.com |
 | **LinkedIn** | [KaimanCorp](https://linkedin.com/company/kaimancorp) |
 | **Teléfono** | +34 XXX XXX XXX (horario comercial CET) |
 
